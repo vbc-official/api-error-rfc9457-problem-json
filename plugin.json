@@ -1,0 +1,17 @@
+{
+  "name": "api-error-rfc9457-problem-json",
+  "displayName": "Standardized API Error Responses Using RFC 9457 Problem Details (Chuẩn hóa Phản hồi Lỗi API theo RFC 9457 Problem Details)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-error-rfc9457-problem-json",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Standardized API Error Responses Using RFC 9457 Problem Details | Chuẩn hóa Phản hồi Lỗi API theo RFC 9457 Problem Details - Triển khai phản hồi lỗi HTTP nhất quán và dễ đọc cho máy",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-error-rfc9457-problem-json (Chuẩn hóa Phản hồi Lỗi API theo RFC 9457 Problem Details) to my current task",
+    "Validate inputs and checklist for api-error-rfc9457-problem-json"
+  ]
+}
